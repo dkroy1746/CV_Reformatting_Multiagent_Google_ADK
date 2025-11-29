@@ -1,0 +1,20 @@
+# Core Google AI / ADK
+google-adk
+google-genai
+
+# PDF parsing (if you add a Python-side reader; adjust to your actual tool)
+tika
+PyMuPDF
+pdfplumber
+
+# Notebook / Colab utilities (often preinstalled in Colab, but listed for completeness)
+ipython
+jupyter
+
+# HTTP / utilities for tools that call external APIs
+requests
+
+# Optional: if you later use Google Cloud-specific client libraries
+google-cloud-documentai
+google-cloud-storage
+
